@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "name": "Alimento Premium para Perros",
+    "category": "Alimentos",
+    "price": 45.99,
+    "description": "Alimento de alta calidad con ingredientes naturales",
+    "image": "/dog-food-bag-premium.jpg",
+    "stock": 25
+  },
+  {
+    "id": "2",
+    "name": "Juguete Pelota para Perros",
+    "category": "Juguetes",
+    "price": 12.99,
+    "description": "Pelota resistente y segura para masticar",
+    "image": "/dog-toy-ball.jpg",
+    "stock": 40
+  },
+  {
+    "id": "3",
+    "name": "Correa Ajustable Gatos",
+    "category": "Accesorios",
+    "price": 18.5,
+    "description": "Correa de seguridad ajustable para gatos",
+    "image": "/cat-harness-leash.jpg",
+    "stock": 15
+  },
+  {
+    "id": "4",
+    "name": "Arena para Gatos Premium",
+    "category": "Accesorios",
+    "price": 22.99,
+    "description": "Arena aglomerante de larga duración sin olor",
+    "image": "/cat-litter-box.jpg",
+    "stock": 30
+  },
+  {
+    "id": "5",
+    "name": "Alimento para Gatos Adultos",
+    "category": "Alimentos",
+    "price": 38.5,
+    "description": "Fórmula balanceada para gatos adultos",
+    "image": "/cat-food-can.jpg",
+    "stock": 22
+  },
+  {
+    "id": "6",
+    "name": "Cama para Mascotas",
+    "category": "Accesorios",
+    "price": 59.99,
+    "description": "Cama cómoda y acogedora para tu mascota",
+    "image": "/pet-bed-cozy.jpg",
+    "stock": 10
+  },
+  {
+    "id": "7",
+    "name": "Collar Deportivo para Perros",
+    "category": "Accesorios",
+    "price": 24.99,
+    "description": "Collar resistente al agua con reflectante",
+    "image": "/dog-collar-sport.jpg",
+    "stock": 35
+  },
+  {
+    "id": "8",
+    "name": "Snacks Dentales para Perros",
+    "category": "Juguetes",
+    "price": 14.99,
+    "description": "Snacks que limpian los dientes de tu perro",
+    "image": "/dog-dental-treats.jpg",
+    "stock": 50
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "f79006de-d44d-407b-bf9b-e2f6235cc503",
+    "email": "admin@petshop.com",
+    "password": "$2a$10$6cP.sTTnXPqfLOUuzNy5..U4rTS1haIbSMa.KhbzNQPz.RAhSajMi",
+    "name": "Administrador",
+    "isAdmin": true
+  },
+  {
+    "id": "d993757c-3a08-438e-9068-956d431cd854",
+    "email": "user@petshop.com",
+    "password": "$2a$10$FpCxYkghDCeTvo/qeAdpNO.3LRG.z1cCcLbdjb1uP5cOMy3enMvgC",
+    "name": "Usuario",
+    "isAdmin": false
+  }
+]

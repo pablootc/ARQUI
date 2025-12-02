@@ -1,0 +1,26 @@
+// Ejemplo de cómo usar WebSocket en el catálogo (opcional)
+// Descomenta en app/catalog/page.tsx para habilitar actualizaciones en tiempo real
+
+/*
+import { useEffect } from 'react'
+import { connectWebSocket, onStockUpdate } from '@/lib/websocket'
+
+// En el useEffect principal:
+useEffect(() => {
+  // Conectar WebSocket
+  connectWebSocket().catch(console.error)
+
+  // Escuchar actualizaciones de stock
+  const unsubscribe = onStockUpdate((data) => {
+    console.log('Stock actualizado:', data.product)
+    // Invalidar caché de productos para refrescar
+    invalidateProductsCache()
+    // Recargar productos
+    loadProducts()
+  })
+
+  return () => {
+    unsubscribe()
+  }
+}, [])
+*/
